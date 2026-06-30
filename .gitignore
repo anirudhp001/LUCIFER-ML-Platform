@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.env
+venv/
+env/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Netlify
+.netlify/
+
+# Logs
+*.log
+tunnel.log
+cf_tunnel.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test files
+test.js
+test2.js
+test3.js
+extracted.js
+
+# Editor
+.vscode/
+.idea/
